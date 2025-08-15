@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #666666;
+    color: #333;
+}
+
+.checkout-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    background: silver;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2, h3 {
+    margin-bottom: 15px;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.row input {
+    width: 48%;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.checkbox input {
+    margin-right: 10px;
+}
+
+.payment-options div {
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #666666;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.total {
+    margin-top: 20px;
+}
+
+.total p {
+    margin-bottom: 10px;
+}
+
+.pay-now {
+    width: 100%;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+}
+
+.pay-now:hover {
+    background-color: #218838;
+}

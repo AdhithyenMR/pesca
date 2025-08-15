@@ -1,0 +1,81 @@
+<html>
+    <head>
+        <title>Registration Form</title>
+        <link rel="stylesheet" href="reg.css">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    </head>
+    <body>
+        <div class="wrapper">
+            <form action="valid/register.php" method="post">
+                <h1>Sign Up</h1>
+                <!-- Full Name -->
+                <div class="input-box">
+                    <div class="input-field">
+                        <input type="text" name="fullname" placeholder="Fullname" required>
+                        <i class='bx bxs-user'></i>
+                    </div>
+                </div>
+                <!-- Username -->
+                <div class="input-box">
+                    <div class="input-field">
+                        <input type="text" name="username" placeholder="Username" required>
+                        <i class='bx bxs-user'></i>
+                    </div>
+                </div>
+                <!-- Email -->
+                <div class="input-box">
+                    <div class="input-field">
+                        <input type="email" name="email" placeholder="Email" required>
+                        <i class='bx bxs-envelope'></i>
+                    </div>
+                </div>
+                <!-- Phone Number -->
+                <div class="input-box">
+                    <div class="input-field">
+                        <input type="number" name="phone_number" placeholder="Phone Number" required>
+                        <i class='bx bx-phone'></i>
+                    </div>
+                </div>
+                <!-- Password -->
+                <div class="input-box">
+                    <div class="input-field">
+                        <input type="password" name="password" placeholder="Password" required>
+                        <i class='bx bxs-lock-alt'></i>
+                    </div>
+                </div>
+                <!-- Confirm Password -->
+                <div class="input-box">
+                    <div class="input-field">
+                        <input type="password" name="confirm_password" placeholder="Confirm password" required>
+                        <i class='bx bxs-lock-alt'></i>
+                    </div>
+                </div>
+                <label><input type="checkbox" required> I confirm that the given information is true and correct</label>
+                <br>
+                <button type="submit" class="btn">Sign Up</button>
+            </form>
+        </div>
+
+        <!-- JavaScript Section -->
+        <script>
+            // Password validation
+            const form = document.querySelector("form");
+            form.addEventListener("submit", function(event) {
+                const password = document.querySelector("input[name=password]").value;
+                const confirmPassword = document.querySelector("input[name=confirm_password]").value;
+
+                if (password !== confirmPassword) {
+                    event.preventDefault();
+                    alert("Passwords do not match!");
+                }
+            });
+
+            // Show error message as a pop-up if it exists in the URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const error = urlParams.get('error');
+            if (error) {
+                alert(decodeURIComponent(error)); // Show the error message in a pop-up
+            }
+        </script>
+    </body>
+</html>
